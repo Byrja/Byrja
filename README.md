@@ -8,6 +8,12 @@ I build Telegram apps and tools for supervising coding agents. I define what sho
 
 [Run the offline demo](https://github.com/Byrja/ai-agent-orchestrator#reproduce-the-decision) · [Inspect the tests](https://github.com/Byrja/ai-agent-orchestrator/blob/main/test_router.py)
 
+### [Autonomous Coding Worker](https://github.com/Byrja/autonomous-coding-worker)
+
+**A player needs six more coins. The patch says zero.** See why the first fix passes the tests, how a separate reviewer catches the mistake, and what happens if someone edits the code after approval.
+
+[Try the Git worktree demo](https://github.com/Byrja/autonomous-coding-worker#run-the-experiment) · [Inspect the failure tests](https://github.com/Byrja/autonomous-coding-worker/blob/main/test_worker.py)
+
 ### AI Development Playbook
 
 **The tests passed. The reviewer approved. Would you merge?**
