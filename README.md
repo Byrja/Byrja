@@ -2,6 +2,10 @@
 
 I build Telegram apps and tools for supervising coding agents. I define what should change, set the boundaries for the agent, and decide whether the evidence is good enough to ship.
 
+**[Would you merge? Try the interactive review →](https://byrja.github.io/ai-engineering-workflow/)**
+
+Challenge a coding agent’s patch, request a fix, then see what happens if the code changes after approval. [Browser simulation source](https://github.com/Byrja/ai-engineering-workflow) · [Product case studies](#product-work)
+
 ### [AI Agent Orchestrator](https://github.com/Byrja/ai-agent-orchestrator)
 
 **The button is visible. Does it work?** Run two checks on the same Telegram menu. One reviewer sees the buttons, another sees the registered handlers. Remove a handler and the router puts the task on hold, even if the previous run passed.
