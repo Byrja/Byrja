@@ -2,7 +2,13 @@
 
 I build Telegram apps and tools for supervising coding agents. I define what should change, set the boundaries for the agent, and decide whether the evidence is good enough to ship.
 
-### Start with a decision
+### [AI Agent Orchestrator](https://github.com/Byrja/ai-agent-orchestrator)
+
+**The button is visible. Does it work?** Run two checks on the same Telegram menu. One reviewer sees the buttons, another sees the registered handlers. Remove a handler and the router puts the task on hold, even if the previous run passed.
+
+[Run the offline demo](https://github.com/Byrja/ai-agent-orchestrator#reproduce-the-decision) · [Inspect the tests](https://github.com/Byrja/ai-agent-orchestrator/blob/main/test_router.py)
+
+### AI Development Playbook
 
 **The tests passed. The reviewer approved. Would you merge?**
 
