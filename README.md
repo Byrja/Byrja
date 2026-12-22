@@ -24,6 +24,12 @@ If the agent edited the patch after review, my answer is no. [Run the offline ex
 
 ### Product work
 
+**[Пацанский Ход · Telegram RPG](https://t.me/kolyan_byrbot)** · [Inside the game economy](https://github.com/Byrja/Byrja/blob/main/gop.md)
+
+Tap **Work** after a break. The server calculates how much energy you recovered, then tells you when to try again or pays out the job with your bonuses.
+
+<a href="https://github.com/Byrja/Byrja/blob/main/gop.md"><img src="gop.png" width="415" alt="Work action: low energy returns a wait time without a payout; enough energy triggers bonuses and a balance update."></a>
+
 **[Гадалка · Telegram Mini App](https://t.me/astro_byrbot)** · [Try the web version](https://byrja.github.io/planchik-app/) · [Case study](https://github.com/Byrja/Byrja/blob/main/gadalka.md)
 
 Two taps to a free reading. A deeper AI interpretation is a separate choice, with the price visible before you ask.
