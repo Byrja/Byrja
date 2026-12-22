@@ -24,14 +24,18 @@ If the agent edited the patch after review, my answer is no. [Run the offline ex
 
 ### Product work
 
+**[Гадалка · Telegram Mini App](https://t.me/astro_byrbot)** · [Try the web version](https://byrja.github.io/planchik-app/) · [Case study](https://github.com/Byrja/Byrja/blob/main/gadalka.md)
+
+Two taps to a free reading. A deeper AI interpretation is a separate choice, with the price visible before you ask.
+
+<a href="https://github.com/Byrja/Byrja/blob/main/gadalka.md"><img src="gadalka.png" width="415" alt="Gadalka: first visit and the Queen of Pentacles reading"></a>
+
 **[Карта дня · Try it in your browser](https://byrja.github.io/days-card/)** · [Source](https://github.com/Byrja/days-card)
 
 Pick a theme and tap the card to reveal a daily message.
 
 <a href="https://byrja.github.io/days-card/"><img src="cards.png" width="415" alt="Daily card on mobile, before and after the reveal"></a>
 
-
-- **[Гадалка · Telegram Mini App](https://github.com/Byrja/planchik-app)** — mobile reading flows, daily check-ins and browser tests. [Web entry](https://byrja.github.io/planchik-app/)
 - **[Clarity CBT](https://github.com/Byrja/dnevnik)** — a guided reflection bot. The engineering challenge: keeping cancel and restart commands available throughout a conversation.
 
 `Python` · `TypeScript` · `Playwright` · `Telegram` · `Linux`
