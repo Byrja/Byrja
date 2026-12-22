@@ -30,6 +30,12 @@ Two taps to a free reading. A deeper AI interpretation is a separate choice, wit
 
 <a href="https://github.com/Byrja/Byrja/blob/main/gadalka.md"><img src="gadalka.png" width="415" alt="Gadalka: first visit and the Queen of Pentacles reading"></a>
 
+**[Мамочка · AI for Telegram groups](https://t.me/mamoolyaBot)** · [How memory works](https://github.com/Byrja/Byrja/blob/main/mamoolya.md)
+
+One message can tell you something about two people. Mamoolya tracks who said what, so the model can distinguish a personal statement from a secondhand claim.
+
+<a href="https://github.com/Byrja/Byrja/blob/main/mamoolya.md"><img src="mamoolya.png" width="415" alt="Fictional example: I play bass is a self-report, Jo plays drums is secondhand, and a shared band is only a guess."></a>
+
 **[Карта дня · Try it in your browser](https://byrja.github.io/days-card/)** · [Source](https://github.com/Byrja/days-card)
 
 Pick a theme and tap the card to reveal a daily message.
